@@ -1,0 +1,40 @@
+.containerSD {
+  text-align: left;
+  display: grid;
+  border-radius: 5px;
+  grid-template-columns: auto auto auto;
+  border-width: 2px;
+  border-style: solid;
+  border-color: rgb(255, 255, 255);
+}
+.table {
+  grid-column-start: 3;
+  color: aliceblue;
+  width: 250px;
+}
+
+.sd {
+  margin-bottom: 20px;
+  align-content: center;
+}
+.sp-btn {
+  max-width: 260px;
+  grid-column-start: 2;
+  margin-left: 5px;
+}
+.sdText {
+  color: rgb(225, 225, 225);
+  text-align: initial;
+}
+
+.sdA {
+  color: #49c64b;
+}
+
+.descSD {
+  color: gray;
+}
+
+.m2 {
+  margin: 2;
+}

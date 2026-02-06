@@ -1,0 +1,32 @@
+.actualRow {
+  display: flex;
+  gap: 50px;
+  margin-left: 5%;
+}
+
+.Acol {
+  text-align: center;
+  margin-left: 50%;
+  position: relative;
+  right: 145px;
+}
+.Aa {
+  color: aquamarine;
+  text-decoration: none;
+}
+.sec {
+  padding: 10px;
+  margin-top: 20px;
+  border-width: 5px;
+  border-style: solid;
+}
+.Ap {
+  color: white;
+}
+
+.Atitle {
+  position: relative;
+  font-size: 20px;
+  height: 0px;
+  color: #65d179;
+}

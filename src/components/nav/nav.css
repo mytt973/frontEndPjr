@@ -1,0 +1,30 @@
+.head {
+  background-color: rgb(44, 54, 64);
+
+  height: 100px;
+
+  align-content: center;
+}
+.navTitle {
+  position: absolute;
+  top: 8px;
+
+  color: whitesmoke;
+  text-decoration: none;
+  margin-left: 10px;
+}
+.navElem {
+  padding-left: 5%;
+  color: whitesmoke;
+  text-decoration: none;
+}
+.navElemTitle {
+  padding-left: 3%;
+  position: relative;
+  top: -25px;
+  color: whitesmoke;
+}
+.navDiv {
+  position: relative;
+  top: -5px;
+}

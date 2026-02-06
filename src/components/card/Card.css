@@ -1,0 +1,16 @@
+.titleCard {
+  color: rgb(212, 212, 212);
+  background-color: rgb(44, 47, 50);
+  padding-left: 5px;
+}
+.textCard {
+  color: "#eee";
+}
+.contentCard {
+  display: "";
+  margin-top: 20;
+  border-color: "green";
+  border-style: "inset";
+  border-width: 1;
+  width: 250;
+}

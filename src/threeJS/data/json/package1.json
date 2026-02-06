@@ -1,0 +1,10 @@
+{
+  "spruce_log": ["_top", "main"],
+  "cartography_table": ["_top"],
+  "enchanting_table": ["_top", "_side", "_bottom"],
+  "purpur_pillar": ["_top", "main"],
+  "stonecutter": ["_top", "_side", "_bottom"],
+  "crimson_nylium": ["_side", "main"],
+  "smooth_stone_slab": ["_side"],
+  "grindstone": ["_side"]
+}

@@ -1,0 +1,27 @@
+.contentStructw {
+  display: grid;
+  position: relative;
+  background-color: rgb(111, 163, 216);
+  background-image: url("/img/cloud.png");
+  opacity: 0.8;
+  min-height: 500px;
+}
+.Sw3 {
+  grid-template-columns: auto auto auto;
+}
+.Sw2 {
+  grid-template-columns: auto auto;
+}
+.contentStruct {
+  margin-left: 50%;
+  position: relative;
+  width: "100%";
+  right: 145px;
+  background-image: url("/img/cieljpg.jpg");
+  width: 290px;
+  padding-top: 15px;
+  padding-bottom: 5px;
+  align-items: "center";
+  align-content: "center";
+  align-self: "center";
+}

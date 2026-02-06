@@ -1,0 +1,10 @@
+{
+  "area": [
+    ["birch_wood", "birch_log"],
+    ["waxed_oxidized_cut_copper", "oxidized_cut_copper"],
+    ["pale_oak_planks", "white_wool"],
+    ["oak_leaves", "oak_log"],
+    ["water", "blue_ice"],
+    ["chest", "bamboo"]
+  ]
+}

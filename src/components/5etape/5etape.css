@@ -1,0 +1,33 @@
+.contents {
+  padding: 10px;
+  flex-direction: row;
+  background-color: rgb(192, 192, 192);
+  display: grid;
+  grid-template-columns: 150px auto;
+  max-width: 450px;
+}
+span.content {
+  color: rgb(60, 60, 60);
+  grid-column-start: 2;
+  border-style: inset;
+  border-color: rgb(213, 77, 77);
+  border: none;
+  border-inline-end-width: 2px;
+}
+image.content {
+  color: rgb(59, 61, 55);
+}
+button.partie {
+  color: rgb(255, 255, 255);
+  background-color: rgb(83, 205, 85);
+  width: 100px;
+  margin-left: 14px;
+}
+.imgCard5 {
+  opacity: 0.6;
+  position: absolute;
+  right: 15px;
+  margin-top: 1px;
+  top: 332px;
+  border-color: rgb(108, 195, 73);
+}

@@ -1,0 +1,22 @@
+footer {
+  min-height: 65px;
+  background-color: rgb(123, 124, 162);
+  border-width: 0px;
+  border-top-width: 2px;
+  border-style: solid;
+  border-color: rgb(30, 210, 33);
+  padding: 15px;
+  padding-bottom: 0px;
+}
+.Fa {
+  text-align: right;
+  padding: 15px;
+}
+.Fp {
+  position: relative;
+  height: 10px;
+  bottom: 20px;
+}
+main {
+  min-height: 496px;
+}

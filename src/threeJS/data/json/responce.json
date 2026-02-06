@@ -1,0 +1,26 @@
+{
+  "area": [
+    ["birch_log", "gold_ore"],
+    ["mangrove_wood", "mangrove_log"],
+    ["magma", "magma_block"],
+    ["water", "blue_ice"],
+    ["chest", "chest"],
+    ["waxed_oxidized_cut_copper", "oxidized_cut_copper"],
+    ["quartz_stairs", "quartz_block_stairs"],
+    ["cherry_slab", "birch_slab"],
+
+    ["skeleton_skull", "cake"],
+    ["wither_skeleton_skull", "cake"],
+    ["creeper_head", "cake"],
+
+    ["oak_button", "air"],
+    ["oak_fence", "air"],
+    ["potted_jungle_sapling", "potted_pink_tulip"],
+    ["white_stained_glass_pane", "red_stained_glass_pane"],
+
+    ["ladder", "redstone_ore"],
+    ["cobblestone_wall", "cobblestone"],
+    ["warped_fence", "gold_block"],
+    ["warped_fence_gate", "gold_ore"]
+  ]
+}

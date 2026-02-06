@@ -1,0 +1,58 @@
+.scroll-container {
+  max-height: 450px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 340px;
+}
+
+.itemOn {
+  border-radius: 5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #26bc62;
+  background-color: #26bc62;
+}
+
+.btn-modif {
+  margin-bottom: 0px;
+}
+
+.del,
+.rename {
+  margin-right: 5px;
+  width: 150px;
+  border: none;
+  border-radius: 5px;
+}
+
+.del {
+  background-color: rgb(222, 67, 43);
+}
+.rename {
+  background-color: rgba(128, 157, 195, 0.718);
+}
+.scroll-item {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.valide {
+  background-color: #85bc26;
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+}
+.publicSection {
+  position: absolute;
+  padding-left: 10px;
+  opacity: 0.9;
+  background-color: #4d5d53;
+  color: whitesmoke;
+  border-radius: 5px;
+  border-style: solid;
+  border-color: #26bc62;
+  border-width: 4px;
+  font-size: 20px;
+}

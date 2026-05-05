@@ -5,8 +5,7 @@ import Camera from "../three2/Camera";
 import * as ad from "../three2/Manage";
 import { useEffect, useState } from "react";
 
-// #spring.data.mongodb.uri=mongodb+srv://serveurUE:eJ35rNabe6uJUjC@cluster1.ccsiz.mongodb.net/?retryWrites=true&w=majority&appName=Cluster1
-// #spring.data.mongodb.database=fnmc
+
 // import {
 //   chaine,
 //   escalier,
